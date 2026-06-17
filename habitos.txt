@@ -1,0 +1,2 @@
+1;Tomar água;SAUDE;ALTA;true
+2;tomar agua;SAUDE;ALTA;true
